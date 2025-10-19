@@ -1,12 +1,23 @@
+let bandera = 0;
+
 while (true) {
-    // let entrada = 0;
-    let dato = prompt("Ingrese un valor:");
-    if (dato == "a") {
-    break;
+    let entrada = prompt("Ingrese un número:");
+    if (entrada == "a") {
+        bandera = sumar(bandera, parseInt(entrada));
+    } else if (entrada == "b") {
+        bandera = restar(bandera, parseInt(entrada));
+    } else {
+        break;
     }
-    console.log(dato * dato);
+
+    console.log(bandera);
 }
 
-function sumar(numero) {
-    return numero += numero;
+function sumar(anterior, nuevo) {
+    return anterior += nuevo;
 }
+
+function restar (anterior, nuevo) {
+    return anterior -= nuevo;
+}
+
